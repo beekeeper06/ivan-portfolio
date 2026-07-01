@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import Scene from "../three/Scene";
 
+
 export default function Hero() {
   return (
     <section className="relative z-10 flex min-h-screen items-center justify-center overflow-hidden">
@@ -59,6 +60,7 @@ export default function Hero() {
         </p>
 
       </div>
+      
 
     </section>
   );

@@ -12,13 +12,12 @@ import Experience from "@/components/experience/Experience";
 import Education from "@/components/education/Education";
 import Certifications from "@/components/certifications/Certifications";
 import Contact from "@/components/contact/Contact";
-import GithubStats from "@/components/github/GithubStats";
+import GithubDashboard from "@/components/github/GithubDashboard";
 import CommandPalette from "@/components/ui/CommandPalette";
-import GithubProjects from "@/components/github/GithubProjects";
 import { languageColors } from "@/lib/languageColors";
 import { formatDistanceToNow } from "date-fns";
 import { EffectComposer, Bloom } from "@react-three/postprocessing";
-
+import AttackSimulation from "@/components/three/AttackSimulation";
 
 export default function Home() {
   return (
@@ -29,7 +28,7 @@ export default function Home() {
       <Stats />
       <Projects/>
       <Terminal /> 
-       <Experience />
+      <Experience />
       <ParticleBackground />
       <Skills />
       <Dashboard />
@@ -37,9 +36,10 @@ export default function Home() {
       <Education />
       <Certifications />
       <Contact />
-      <GithubStats />
+      <GithubDashboard />
       <CommandPalette />
-      <GithubProjects />
+      <AttackSimulation />
+
 
     </>
   );

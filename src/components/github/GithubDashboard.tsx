@@ -1,6 +1,7 @@
 import { getGithubUser, getRepositories } from "@/lib/github";
-import GithubStats from "./GithubStats";
+import GithubLanguages from "./GithubLanguages";
 import GithubProjects from "./GithubProjects";
+import GithubStats from "./GithubStats";
 
 export default async function GithubDashboard() {
   const user = await getGithubUser();
@@ -15,7 +16,6 @@ export default async function GithubDashboard() {
         GitHub Intelligence Center
       </h2>
 
-      // @ts-ignore: Props types may be defined elsewhere; ignore for now
       <GithubStats user={user} repos={repos} />
 
       <div className="mt-16">
