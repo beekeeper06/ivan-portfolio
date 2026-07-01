@@ -43,7 +43,7 @@ export async function getRepositories(): Promise<GitHubRepo[]> {
     throw new Error("Unable to fetch repositories.");
   }
 
-  const repos = (await res.json()) as GitHubRepo[];
+  const repos = (await res.json()) as (GitHubRepo & { fork?: boolean })[];
 
   return repos
     .filter((repo) => !repo.fork)
