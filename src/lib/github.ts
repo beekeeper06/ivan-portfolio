@@ -23,12 +23,16 @@ export async function getGithubUser() {
 
   return res.json() as Promise<GitHubUser>;
 }
+
 import { GitHubRepo } from "@/types/github";
 
 export async function getRepositories(): Promise<GitHubRepo[]> {
   const res = await fetch(
     "https://api.github.com/users/beekeeper06/repos?sort=updated&per_page=100",
     {
+      headers: {
+        Accept: "application/vnd.github+json",
+      },
       next: {
         revalidate: 3600,
       },
@@ -42,6 +46,6 @@ export async function getRepositories(): Promise<GitHubRepo[]> {
   const repos = (await res.json()) as GitHubRepo[];
 
   return repos
-    .filter((repo) => !repo.name.endsWith(".github.io"))
+    .filter((repo) => !repo.fork)
     .sort((a, b) => b.stargazers_count - a.stargazers_count);
 }

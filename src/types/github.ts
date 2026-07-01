@@ -7,6 +7,6 @@ export interface GitHubRepo {
   stargazers_count: number;
   forks_count: number;
   language: string | null;
-  topics: string[];
   updated_at: string;
+  topics: string[];
 }
