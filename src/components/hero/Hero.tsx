@@ -39,6 +39,7 @@ export default function Hero() {
       </motion.div>
 
       <div className="ml-16 max-w-xl">
+        
 
         <motion.h1
         initial={{opacity:0,y:50}}
