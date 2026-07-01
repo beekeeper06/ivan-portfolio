@@ -1,8 +1,10 @@
 "use client";
 
-import { MeshProps } from "@react-three/fiber";
+import type { ComponentPropsWithoutRef } from "react";
 
-export default function AttackNode(props: MeshProps) {
+type AttackNodeProps = ComponentPropsWithoutRef<"mesh">;
+
+export default function AttackNode(props: AttackNodeProps) {
   return (
     <mesh {...props}>
       <sphereGeometry args={[0.04, 16, 16]} />
