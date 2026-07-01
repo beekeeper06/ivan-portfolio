@@ -17,6 +17,7 @@ import CommandPalette from "@/components/ui/CommandPalette";
 import GithubProjects from "@/components/github/GithubProjects";
 import { languageColors } from "@/lib/languageColors";
 import { formatDistanceToNow } from "date-fns";
+import { EffectComposer, Bloom } from "@react-three/postprocessing";
 
 
 export default function Home() {
