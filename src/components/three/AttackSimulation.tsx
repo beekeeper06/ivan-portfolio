@@ -34,13 +34,24 @@ export default function AttackSimulation() {
 
   return (
     <>
-      <AttackNode position={nairobi} />
+      <AttackNode position={nairobi}
+  city="Nairobi"
+/>
 
-      <AttackNode position={london} />
+      <AttackNode
+  position={london}
+  city="London"
+/>
 
-      <AttackNode position={newYork} />
+      <AttackNode
+  position={newYork}
+  city="New York"
+/>
 
-      <AttackNode position={tokyo} />
+      <AttackNode
+  position={newYork}
+  city="New York"
+/>
 
       <AttackArc
         start={newYork}
