@@ -8,6 +8,11 @@ import Projects from "@/components/projects/Projects";
 import Skills from "@/components/skills/Skills";
 import Dashboard from "@/components/dashboard/Dashboard";
 import AIAssistant from "@/components/assistant/AIAssistant";
+import Experience from "@/components/experience/Experience";
+import Education from "@/components/education/Education";
+import Certifications from "@/components/certifications/Certifications";
+import Contact from "@/components/contact/Contact";
+import GithubStats from "@/components/github/GithubStats";
 
 
 export default function Home() {
@@ -19,11 +24,15 @@ export default function Home() {
       <Stats />
       <Projects/>
       <Terminal /> 
+       <Experience />
       <ParticleBackground />
       <Skills />
       <Dashboard />
       <AIAssistant />
-
+      <Education />
+      <Certifications />
+      <Contact />
+      <GithubStats />
 
     </>
   );
