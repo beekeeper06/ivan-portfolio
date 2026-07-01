@@ -13,6 +13,7 @@ import Education from "@/components/education/Education";
 import Certifications from "@/components/certifications/Certifications";
 import Contact from "@/components/contact/Contact";
 import GithubStats from "@/components/github/GithubStats";
+import CommandPalette from "@/components/ui/CommandPalette";
 
 
 export default function Home() {
@@ -33,6 +34,7 @@ export default function Home() {
       <Certifications />
       <Contact />
       <GithubStats />
+      <CommandPalette />
 
     </>
   );
