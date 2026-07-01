@@ -15,6 +15,8 @@ import Contact from "@/components/contact/Contact";
 import GithubStats from "@/components/github/GithubStats";
 import CommandPalette from "@/components/ui/CommandPalette";
 import GithubProjects from "@/components/github/GithubProjects";
+import { languageColors } from "@/lib/languageColors";
+import { formatDistanceToNow } from "date-fns";
 
 
 export default function Home() {

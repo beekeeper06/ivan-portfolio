@@ -1,6 +1,7 @@
-import { languageColors } from "@/lib/languageColors";
 import { GitHubRepo } from "@/types/github";
 import { Star, GitFork, ExternalLink } from "lucide-react";
+import { formatDistanceToNow } from "date-fns";
+import { languageColors } from "@/lib/languageColors";
 
 interface Props {
   repo: GitHubRepo;
