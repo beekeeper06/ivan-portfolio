@@ -1,3 +1,4 @@
+import { languageColors } from "@/lib/languageColors";
 import { GitHubRepo } from "@/types/github";
 import { Star, GitFork, ExternalLink } from "lucide-react";
 
@@ -29,11 +30,24 @@ export default function ProjectCard({ repo }: Props) {
           {repo.forks_count}
         </span>
 
-        {repo.language && (
-          <span className="text-cyan-400">
-            {repo.language}
-          </span>
-        )}
+        <div className="flex items-center gap-2">
+
+      <div
+         style={{
+         background:
+          languageColors[repo.language ?? ""] ?? "#999",
+}}
+className="w-3 h-3 rounded-full"
+/>
+
+<span>
+
+{repo.language}
+
+</span>
+
+</div>
+       
 
       </div>
 
