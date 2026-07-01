@@ -14,6 +14,7 @@ import Certifications from "@/components/certifications/Certifications";
 import Contact from "@/components/contact/Contact";
 import GithubStats from "@/components/github/GithubStats";
 import CommandPalette from "@/components/ui/CommandPalette";
+import GithubProjects from "@/components/github/GithubProjects";
 
 
 export default function Home() {
@@ -35,6 +36,7 @@ export default function Home() {
       <Contact />
       <GithubStats />
       <CommandPalette />
+      <GithubProjects />
 
     </>
   );
