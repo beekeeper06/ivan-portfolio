@@ -18,7 +18,7 @@ export default function HeroScene() {
       <pointLight
         position={[-5, -5, 5]}
         intensity={1}
-        color="#00FFF5"
+        color="#ff0000"
       />
 
       <Earth />

@@ -26,7 +26,7 @@ export default function RadarPulse({
     <mesh position={position} ref={mesh}>
       <ringGeometry args={[0.05, 0.08, 32]} />
       <meshBasicMaterial
-        color="#00FFF5"
+        color="#ff4000"
         transparent
       />
     </mesh>

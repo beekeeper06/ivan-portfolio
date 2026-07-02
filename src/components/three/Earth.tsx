@@ -17,7 +17,12 @@ export default function Earth() {
     <>
       <mesh ref={earthRef}>
         <sphereGeometry args={[2, 64, 64]} />
-        <meshPhongMaterial color="#4f46e5" shininess={25} />
+        <meshPhongMaterial color="#110201" shininess={25} />
+      </mesh>
+
+      <mesh>
+        <sphereGeometry args={[2.01, 64, 64]} />
+        <meshBasicMaterial color="#0622f0" wireframe transparent opacity={0.35} />
       </mesh>
 
       <mesh ref={cloudsRef}>

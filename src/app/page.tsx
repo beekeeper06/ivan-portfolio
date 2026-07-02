@@ -17,7 +17,6 @@ import CommandPalette from "@/components/ui/CommandPalette";
 import { languageColors } from "@/lib/languageColors";
 import { formatDistanceToNow } from "date-fns";
 import { EffectComposer, Bloom } from "@react-three/postprocessing";
-import AttackSimulation from "@/components/three/AttackSimulation";
 
 export default function Home() {
   return (
@@ -38,7 +37,7 @@ export default function Home() {
       <Contact />
       <GithubDashboard />
       <CommandPalette />
-      <AttackSimulation />
+      
 
 
     </>

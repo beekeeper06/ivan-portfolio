@@ -3,6 +3,7 @@
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls, Stars } from "@react-three/drei";
 import Earth from "./Earth";
+import AttackSimulation from "./AttackSimulation";
 
 export default function Scene() {
   return (
@@ -10,6 +11,7 @@ export default function Scene() {
       camera={{ position: [0, 0, 5], fov: 45 }}
       className="absolute inset-0"
     >
+      {/* Lighting */}
       <ambientLight intensity={1.2} />
 
       <directionalLight
@@ -17,6 +19,13 @@ export default function Scene() {
         intensity={3}
       />
 
+      <pointLight
+        position={[-3, -2, 3]}
+        intensity={1.5}
+        color="#00FFF5"
+      />
+
+      {/* Background */}
       <Stars
         radius={120}
         depth={50}
@@ -25,12 +34,17 @@ export default function Scene() {
         fade
       />
 
+      {/* Globe */}
       <Earth />
 
+      {/* Cyber Attack Simulation */}
+      <AttackSimulation />
+
+      {/* Controls */}
       <OrbitControls
         enableZoom={false}
         autoRotate
-        autoRotateSpeed={0.5}
+        autoRotateSpeed={2}
       />
     </Canvas>
   );

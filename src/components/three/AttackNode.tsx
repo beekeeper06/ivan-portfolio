@@ -5,10 +5,12 @@ import { useState, type ComponentPropsWithoutRef } from "react";
 
 interface AttackNodeProps extends ComponentPropsWithoutRef<"mesh"> {
   city: string;
+  color?: string;
 }
 
 export default function AttackNode({
   city,
+  color = "#ff4d4d",
   ...props
 }: AttackNodeProps) {
   const [hovered, setHovered] = useState(false);
@@ -19,10 +21,12 @@ export default function AttackNode({
       onPointerOver={() => setHovered(true)}
       onPointerOut={() => setHovered(false)}
     >
-      <sphereGeometry args={[0.04, 16, 16]} />
+      <sphereGeometry args={[0.08,32,32]} />
 
-      <meshBasicMaterial
-        color={hovered ? "#915EFF" : "#00FFF5"}
+      <meshStandardMaterial
+        emissive={color}
+        emissiveIntensity={5}
+        color={color}
       />
 
       {hovered && (
@@ -37,7 +41,7 @@ export default function AttackNode({
               py-2
               rounded-xl
               border
-              border-cyan-400/30
+              border-red-400/30
               text-white
               text-xs
               whitespace-nowrap
