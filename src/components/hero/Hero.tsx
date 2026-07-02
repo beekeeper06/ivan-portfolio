@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import Scene from "../three/Scene";
+import ResumeButton from "../resume/ResumeButton";
 
 
 
@@ -26,7 +27,7 @@ export default function Hero() {
           className="flex-shrink-0"
         >
           <Image
-            src="/home/ivan/ivan-portfolio/public/images/ivan.png"
+            src="/images/ivan.png"
             width={250}
             height={350}
             alt="Ivan"
@@ -50,8 +51,12 @@ export default function Hero() {
           <p className="mt-6 text-base text-gray-300 sm:text-lg">
             Bug Bounty Hunter • Full Stack Developer • Security Enthusiast
           </p>
+          <div className="mt-8 flex gap-4">
+  <ResumeButton />
+</div>
         </div>
       </div>
+    
     </section>
   );
 }
