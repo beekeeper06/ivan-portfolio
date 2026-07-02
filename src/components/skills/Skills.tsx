@@ -7,13 +7,13 @@ import {
   SiDocker,
   SiSplunk,
   SiElastic,
-  SiAzure,
-  SiGoogle,
+  SiGooglechronicle,
   SiUbuntu,
   SiKubernetes,
-  SiWindows,
   SiCrowdsource,
-  SiOpenai,
+  SiBugcrowd,
+  SiOpenvpn,
+  SiOpenssl,
 } from "react-icons/si";
 
 const skills = [
@@ -22,13 +22,13 @@ const skills = [
   { icon: SiDocker, name: "Docker", color: "#2496ED" },
   { icon: SiSplunk, name: "Splunk", color: "#00C7B7" },
   { icon: SiElastic, name: "Elastic SIEM", color: "#00BFB3" },
-  { icon: SiAzure, name: "Azure Sentinel", color: "#0078D4" },
-  { icon: SiGoogle, name: "Google SecOps", color: "#4285F4" },
+  { icon: SiGooglechronicle, name: "Google Chronicle", color: "#4285F4" },
   { icon: SiUbuntu, name: "Ubuntu Security", color: "#E95420" },
   { icon: SiKubernetes, name: "Kubernetes", color: "#326CE5" },
-  { icon: SiWindows, name: "Windows Forensics", color: "#0078D4" },
   { icon: SiCrowdsource, name: "MITRE ATT&CK", color: "#FF5A5F" },
-  { icon: SiOpenai, name: "Threat Intel", color: "#412991" },
+  { icon: SiBugcrowd, name: "Bug Bounty", color: "#FF5A5F" },
+  { icon: SiOpenvpn, name: "VPN Security", color: "#4F46E5" },
+  { icon: SiOpenssl, name: "OpenSSL", color: "#A78BFA" },
 ];
 
 export default function Skills() {

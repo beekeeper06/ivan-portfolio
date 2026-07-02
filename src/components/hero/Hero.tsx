@@ -26,7 +26,7 @@ export default function Hero() {
           className="flex-shrink-0"
         >
           <Image
-            src="/images/ivan.png"
+            src="/home/ivan/ivan-portfolio/public/images/ivan.png"
             width={250}
             height={350}
             alt="Ivan"
