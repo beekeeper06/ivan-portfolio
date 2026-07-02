@@ -18,6 +18,7 @@ import { languageColors } from "@/lib/languageColors";
 import { formatDistanceToNow } from "date-fns";
 import { EffectComposer, Bloom } from "@react-three/postprocessing";
 
+
 export default function Home() {
   return (
     <>
@@ -37,7 +38,7 @@ export default function Home() {
       <Contact />
       <GithubDashboard />
       <CommandPalette />
-      
+         
 
 
     </>

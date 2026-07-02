@@ -2,8 +2,8 @@ export const education = [
   {
     institution: "Mount Kenya University",
     program: "Bachelor of Science in Information Technology",
-    period: "2023 - Present",
+    period: "2025 - Present",
     description:
-      "Focused on software engineering, cybersecurity, networking, databases, and modern web technologies.",
+      "Focused on Computer Science, cybersecurity, networking, databases, and modern web technologies.",
   },
 ];
